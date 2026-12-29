@@ -1,223 +1,265 @@
-FYBCA – Selected Practical Solutions Page 2
-Section I – Mathematics
-Assignment 2: Logic
-Set A – Q2. Converse, contrapositive and inverse
-Rule: For “If P, then Q”: converse = If Q then P; contrapositive = If not Q then not P; inverse = If not P then not Q.
-(a) “I will be happy if there is no pollution in the city.” Let P = no pollution; Q = I will be happy.
-Converse: If I am happy, then there is no pollution in the city.
-Contrapositive: If I am not happy, then there is pollution in the city.
-Inverse: If there is pollution in the city, then I will not be happy.
-(b) “If today is a holiday, then I go to the movies.” Let P = today is a holiday; Q = I go to the movies.
-Converse: If I go to the movies, then today is a holiday.
-Contrapositive: If I do not go to the movies, then today is not a holiday.
-Inverse: If today is not a holiday, then I do not go to the movies.
-(c) “If it is cold weather, then I wear a sweater.” Let P = it is cold; Q = I wear a sweater.
-Converse: If I wear a sweater, then it is cold weather.
-Contrapositive: If I do not wear a sweater, then it is not cold weather.
-Inverse: If it is not cold weather, then I do not wear a sweater.
-Set A – Q3. Check logical equivalence using truth tables
-(i) (p OR q) AND (p OR r) is equivalent to p OR (q AND r).
-p q r LHS RHS
-T T T T T
-T T F T T
-T F T T T
-T F F T T
-F T T T T
-F T F F F
-F F T F F
-F F F F F
-Result: Both columns match in every row. The propositions are logically equivalent.
-(ii) NOT(p OR (NOT p AND q)) is equivalent to NOT p AND NOT q.
-p q LHS RHS
-T T F F
-T F F F
-F T F F
-F F T T
-Result: Both columns match in every row. The propositions are logically equivalent. FYBCA – Selected Practical Solutions Page 3
-Set B – Q5. Prove the equivalence
-(P → C) AND (Q → C) is equivalent to (P OR Q) → C.
-(a) Truth table
-P Q C LHS RHS
-T T T T T
-T T F F F
-T F T T T
-T F F F F
-F T T T T
-F T F F F
-F F T T T
-F F F T T
-Result: LHS and RHS are equal in all rows, so the equivalence is proved.
-(b) Using laws of logic
-(P → C) AND (Q → C)
-= (NOT P OR C) AND (NOT Q OR C) [Implication law]
-= (NOT P AND NOT Q) OR C [Distributive law]
-= NOT(P OR Q) OR C [De Morgan’s law]
-= (P OR Q) → C [Implication law]
+================================================================================
+FYBCA PRACTICAL EXAM: SELECTED QUESTIONS - SIMPLE BEGINNER SOLUTIONS
+Applied Mathematics and Statistics Laboratory Workbook (FYBCA 2026-27)
+​Study tip: Type each R program yourself and run it. Learn what each command does
+instead of memorising only the output.
+​================================================================================
+SECTION I - MATHEMATICS
+​ASSIGNMENT 2: LOGIC
+​Set A - Q2. Converse, contrapositive and inverse
+Rule: For "If P, then Q":
+​Converse       : If Q, then P
+​Contrapositive : If not Q, then not P
+​Inverse        : If not P, then not Q
+​(a) "I will be happy if there is no pollution in the city."
+Let P = no pollution in the city; Q = I will be happy.
+- Converse       : If I am happy, then there is no pollution in the city.
+- Contrapositive : If I am not happy, then there is pollution in the city.
+- Inverse        : If there is pollution in the city, then I will not be happy.
+​(b) "If today is a holiday, then I go to the movies."
+Let P = today is a holiday; Q = I go to the movies.
+- Converse       : If I go to the movies, then today is a holiday.
+- Contrapositive : If I do not go to the movies, then today is not a holiday.
+- Inverse        : If today is not a holiday, then I do not go to the movies.
+​(c) "If it is cold weather, then I wear a sweater."
+Let P = it is cold weather; Q = I wear a sweater.
+- Converse       : If I wear a sweater, then it is cold weather.
+- Contrapositive : If I do not wear a sweater, then it is not cold weather.
+- Inverse        : If it is not cold weather, then I do not wear a sweater.
+​Set A - Q3. Check logical equivalence using truth tables
+​(i) (p OR q) AND (p OR r)  is equivalent to  p OR (q AND r)
+LHS = (p OR q) AND (p OR r)
+RHS = p OR (q AND r)
+​p | q | r | LHS | RHS
+--+---+---+-----+----
+T | T | T |  T  |  T
+T | T | F |  T  |  T
+T | F | T |  T  |  T
+T | F | F |  T  |  T
+F | T | T |  T  |  T
+F | T | F |  F  |  F
+F | F | T |  F  |  F
+F | F | F |  F  |  F
+​Result: Both columns match in every row. The propositions are logically equivalent.
+​(ii) NOT(p OR (NOT p AND q))  is equivalent to  NOT p AND NOT q
+LHS = NOT(p OR (NOT p AND q))
+RHS = NOT p AND NOT q
+​p | q | LHS | RHS
+--+---+-----+----
+T | T |  F  |  F
+T | F |  F  |  F
+F | T |  F  |  F
+F | F |  T  |  T
+​Result: Both columns match in every row. The propositions are logically equivalent.
+​Set B - Q5. Prove the equivalence
+(P -> C) AND (Q -> C)  is equivalent to  (P OR Q) -> C
+​(a) Truth table
+LHS = (P -> C) AND (Q -> C)
+RHS = (P OR Q) -> C
+​P | Q | C | LHS | RHS
+--+---+---+-----+----
+T | T | T |  T  |  T
+T | T | F |  F  |  F
+T | F | T |  T  |  T
+T | F | F |  F  |  F
+F | T | T |  T  |  T
+F | T | F |  F  |  F
+F | F | T |  T  |  T
+F | F | F |  T  |  T
+​Result: LHS and RHS are equal in all rows, so the equivalence is proved.
+​(b) Using laws of logic
+(P -> C) AND (Q -> C)
+= (NOT P OR C) AND (NOT Q OR C)   [Implication law]
+= (NOT P AND NOT Q) OR C          [Distributive law]
+= NOT(P OR Q) OR C                [De Morgan's law]
+= (P OR Q) -> C                   [Implication law]
 Hence proved.
-Assignment 3: Relation and Function
-Set A – Q2. Find inverse relations and composite relation
-Given A = {1, 2, 3, 4, 5}, R = {(1,3), (5,2), (4,4)} and S = {(1,2), (3,4), (3,2), (4,5), (5,3), (1,5)}.
-Step 1 – Inverse of R: Reverse each ordered pair.
-R■¹ = {(3,1), (2,5), (4,4)}
-Step 2 – Inverse of S: Reverse each ordered pair.
-S■¹ = {(2,1), (4,3), (2,3), (5,4), (3,5), (5,1)}
-Step 3 – Composite relation R■S: Apply S first, then R. Follow the second number of an S-pair into the first
+​ASSIGNMENT 3: RELATION AND FUNCTION
+​Set A - Q2. Find inverse relations and composite relation
+Given:
+A = {1, 2, 3, 4, 5}
+R = {(1,3), (5,2), (4,4)}
+S = {(1,2), (3,4), (3,2), (4,5), (5,3), (1,5)}
+​Step 1 - Inverse of R (reverse each ordered pair):
+R^-1 = {(3,1), (2,5), (4,4)}
+​Step 2 - Inverse of S (reverse each ordered pair):
+S^-1 = {(2,1), (4,3), (2,3), (5,4), (3,5), (5,1)}
+​Step 3 - Composite relation R o S:
+Apply S first, then R. Follow the second number of an S-pair into the first
 number of an R-pair. This gives (3,4) and (4,2).
-R■S = {(3,4), (4,2)}
-Note: This uses the standard convention that R■S means first S, then R. Follow your teacher’s convention if it is defined
-differently.
-Set B – Q5. Check whether each function is one-one and onto
-Remember: One-one means different inputs have different outputs. Onto means every value in the codomain is
-reached.
-(i) g: Z → E, g(x) = 2x. One-one: Yes. Onto: Yes, because every even integer is 2 times an integer. Answer: both
-one-one and onto. FYBCA – Selected Practical Solutions Page 4
-(ii) h: N → E, h(x) = 2x. One-one: Yes. Onto: No, because negative even integers are not produced by
-natural-number inputs. Answer: one-one but not onto.
-(iii) s: N → E■, s(x) = 2x. One-one: Yes. Onto: Yes, because every positive even integer is 2 times a natural
-number. Answer: both one-one and onto.
-Assumption: N means positive natural numbers and E■ means positive even integers, as commonly used in this question.
-Assignment 4: Counting Principles
-Set A – Q2. Binary strings of length 6 which begin OR end with 1
+R o S = {(3,4), (4,2)}
+​Note: This uses the standard convention that R o S means first S, then R.
+Follow your teacher's convention if it is defined differently.
+​Set B - Q5. Check whether each function is one-one and onto
+Remember:
+​One-one: Different inputs have different outputs.
+​Onto: Every value in the codomain is reached.
+​(i) g: Z -> E, g(x) = 2x
+- One-one: Yes.
+- Onto: Yes, because every even integer is 2 times an integer.
+- Answer: Both one-one and onto.
+​(ii) h: N -> E, h(x) = 2x
+- One-one: Yes.
+- Onto: No, because negative even integers are not produced by natural-number inputs.
+- Answer: One-one, but not onto.
+​(iii) s: N -> E+, s(x) = 2x
+- One-one: Yes.
+- Onto: Yes, because every positive even integer is 2 times a natural number.
+- Answer: Both one-one and onto.
+​Assumption: N means positive natural numbers and E+ means positive even integers.
+​ASSIGNMENT 4: COUNTING PRINCIPLES
+​Set A - Q2. Binary strings of length 6 which begin OR end with 1
 A binary string uses only 0 and 1.
-Step 1: Begin with 1. The first digit is fixed, so 5 places are free: 2■ = 32.
-Step 2: End with 1. The last digit is fixed, so 5 places are free: 2■ = 32.
-Step 3: Begin AND end with 1. Both ends are fixed, so 4 places are free: 2■ = 16.
-Step 4: Add the first two results and subtract the overlap once: 32 + 32 − 16 = 48.
-Final answer: 48 binary strings.
-Section II – Statistics (R Programming)
-Assignment 1 – Set A Q1. Create vectors and calculate operations
-Given x = 4, 6, 2, 7, 1, 8 and y = 4, 8. R repeats the shorter vector to match the longer vector.
-x = c(4, 6, 2, 7, 1, 8)
+​Step 1: Begin with 1. First digit is fixed, 5 places are free: 2^5 = 32.
+Step 2: End with 1. Last digit is fixed, 5 places are free: 2^5 = 32.
+Step 3: Begin AND end with 1. Both ends are fixed, 4 places are free: 2^4 = 16.
+Step 4: Add the first two results and subtract the overlap once:
+32 + 32 - 16 = 48.
+​Final answer: 48 binary strings.
+​================================================================================
+SECTION II - STATISTICS (R PROGRAMMING)
+​ASSIGNMENT 1 - SET A, Q1: Create vectors and calculate operations
+​Given x = 4, 6, 2, 7, 1, 8 and y = 4, 8.
+Note: R repeats the shorter vector (y) to match the longer vector (x).
+​R Code:
+​x = c(4, 6, 2, 7, 1, 8)
 y = c(4, 8)
-a = x + y
+​a = x + y
 b = x / y
 c = x * y
-print(x)
+​print(x)
 print(y)
 print(a)
 print(b)
 print(c)
-Output:
-x: 4 6 2 7 1 8
-y: 4 8
-x + y: 8 14 6 11 5 16
-x / y: 1.000 0.750 0.500 1.750 0.125 1.000
-x * y: 16 48 8 56 4 64
-Assignment 1 – Set A Q2. Data frame of states and wheat yield
-State Yield (kg/acre)
-Punjab 728
-Haryana 1753
-U.P 1475
-Gujarat 1980
-Bihar 2210
-Karnataka 2270 FYBCA – Selected Practical Solutions Page 5
-state = c("Punjab", "Haryana", "U.P",
- "Gujarat", "Bihar", "Karnataka")
+​Output:
+​x     : 4 6 2 7 1 8
+y     : 4 8
+x + y : 8 14 6 11 5 16
+x / y : 1.000 0.750 0.500 1.750 0.125 1.000
+x * y : 16 48 8 56 4 64
+​ASSIGNMENT 1 - SET A, Q2: Data frame of states and wheat yield
+​Data:
+Punjab (728), Haryana (1753), U.P (1475), Gujarat (1980), Bihar (2210), Karnataka (2270)
+​R Code:
+​state = c("Punjab", "Haryana", "U.P", "Gujarat", "Bihar", "Karnataka")
 yield = c(728, 1753, 1475, 1980, 2210, 2270)
-data = data.frame(state, yield)
+​data = data.frame(state, yield)
 print(data)
-result = data[data$yield < 1500, ]
+​result = data[data$yield < 1500, ]
 print(result)
-Result: Punjab (728) and U.P (1475) have average yield below 1500 kg per acre.
-Assignment 1 – Set B Q4. Create a data frame of student marks
-a = c(65, 89, 75, 95, 89)
+​Result:
+​Punjab (728) and U.P (1475) have average yield below 1500 kg per acre.
+​ASSIGNMENT 1 - SET B, Q4: Create a data frame of student marks
+​R Code:
+​a = c(65, 89, 75, 95, 89)
 b = c(52, 69, 70, 81, 85)
-student_marks = data.frame(
- Marks_of_A = a,
- Marks_of_B = b
+​student_marks = data.frame(
+Marks_of_A = a,
+Marks_of_B = b
 )
 print(student_marks)
-Marks of A Marks of B
-1 65 52
-2 89 69
-3 75 70
-4 95 81
-5 89 85
-Assignment 2 – Set A Q1. Draw a histogram
-Weekly TV viewing times for 20 people: 25, 41, 27, 32, 43, 66, 35, 31, 15, 5, 34, 26, 32, 38, 16, 30, 38, 30, 20, 21.
-x = c(25, 41, 27, 32, 43, 66, 35, 31,
- 15, 5, 34, 26, 32, 38, 16, 30,
- 38, 30, 20, 21)
-hist(x,
- main = "Weekly TV Viewing Time",
- xlab = "Hours",
- ylab = "Number of People",
- col = "green")
-Explanation: c() stores the observations. hist() draws the histogram. main is the graph title; xlab and ylab name
-the axes; col sets the bar colour.
-Assignment 4 – Set B Q2. Skewness of hospital-stay data
-Data: 4, 4, 12, 18, 9, 6, 12, 3, 6, 15, 7, 3, 55, 1, 10, 13, 5, 7, 1, 23, 9.
-x = c(4, 4, 12, 18, 9, 6, 12, 3, 6, 15,
- 7, 3, 55, 1, 10, 13, 5, 7, 1, 23, 9)
+​Output:
+​Marks_of_A Marks_of_B
+1         65         52
+2         89         69
+3         75         70
+4         95         81
+5         89         85
+​ASSIGNMENT 2 - SET A, Q1: Draw a histogram
+​Weekly TV viewing times for 20 people:
+25, 41, 27, 32, 43, 66, 35, 31, 15, 5, 34, 26, 32, 38, 16, 30, 38, 30, 20, 21.
+​R Code:
+​x = c(25, 41, 27, 32, 43, 66, 35, 31, 15, 5,
+34, 26, 32, 38, 16, 30, 38, 30, 20, 21)
+​hist(x,
+main = "Weekly TV Viewing Time",
+xlab = "Hours",
+ylab = "Number of People",
+col = "green")
+​Explanation:
+​c() stores the observations.
+​hist() draws the histogram.
+​main is the graph title.
+​xlab and ylab name the axes.
+​col sets the bar colour.
+​ASSIGNMENT 4 - SET B, Q2: Skewness of hospital-stay data
+​Data: 4, 4, 12, 18, 9, 6, 12, 3, 6, 15, 7, 3, 55, 1, 10, 13, 5, 7, 1, 23, 9.
+​R Code:
+​x = c(4, 4, 12, 18, 9, 6, 12, 3, 6, 15, 7, 3, 55, 1, 10, 13, 5, 7, 1, 23, 9)
 n = length(x)
 m = mean(x)
-# Find mode
-t = table(x)
+​Find mode
+​t = table(x)
 mo = as.numeric(names(t)[which.max(t)])
-# Population variance and standard deviation FYBCA – Selected Practical Solutions Page 6
-v = sum((x - m)^2) / n
+​Population variance and standard deviation
+​v = sum((x - m)^2) / n
 sd = sqrt(v)
-# Karl Pearson's coefficient
-skp = (m - mo) / sd
-# Third central moment and moment coefficient
-cm3 = sum((x - m)^3) / n
-beta1 = cm3^2 / v^3
+​Karl Pearson's coefficient
+​skp = (m - mo) / sd
+​Third central moment and moment coefficient
+​cm3 = sum((x - m)^3) / n
+beta1 = (cm3^2) / (v^3)
 g1 = sign(cm3) * sqrt(beta1)
-print(m)
+​print(m)
 print(mo)
 print(sd)
 print(skp)
 print(g1)
-Measure Approximate result
-Mean 10.6190
-Mode 4
-Population SD 11.3409
-Karl Pearson coefficient 0.5836
-Moment coefficient (γ■) 2.8107
-Interpretation: The coefficients are positive, so the distribution is positively skewed.
-Note: This uses population standard deviation and the workbook’s moment-based formula. R’s built-in mode() is not the
-statistical mode; table() is used here to find the most frequent value.
-Assignment 5 – Set B Q4. Correlation and regression of demand on price
-Price: 22, 24, 26, 28, 30, 32, 34, 36, 38, 40.
-Demand: 60, 58, 58, 50, 48, 48, 48, 42, 36, 32.
-price = c(22, 24, 26, 28, 30,
- 32, 34, 36, 38, 40)
-demand = c(60, 58, 58, 50, 48,
- 48, 48, 48, 42, 36, 32)
-# Scatter diagram
-plot(price, demand,
- main = "Price and Demand",
- xlab = "Price",
- ylab = "Demand",
- col = "blue",
- pch = 19)
-# Correlation
-r = cor(price, demand)
+​Approximate Results:
+​Mean                     : 10.6190
+​Mode                     : 4
+​Population SD            : 11.3409
+​Karl Pearson coefficient : 0.5836
+​Moment coefficient (g1)  : 2.8107
+​Interpretation:
+​The coefficients are positive, so the distribution is positively skewed.
+​Note:
+​R's built-in mode() is not the statistical mode; table() is used here to find
+the most frequent value.
+​ASSIGNMENT 5 - SET B, Q4: Correlation and regression of demand on price
+​Price  : 22, 24, 26, 28, 30, 32, 34, 36, 38, 40
+Demand : 60, 58, 58, 50, 48, 48, 48, 42, 36, 32
+​R Code:
+​price  = c(22, 24, 26, 28, 30, 32, 34, 36, 38, 40)
+demand = c(60, 58, 58, 50, 48, 48, 48, 42, 36, 32)
+​Scatter diagram
+​plot(price, demand,
+main = "Price and Demand",
+xlab = "Price",
+ylab = "Demand",
+col = "blue",
+pch = 19)
+​Correlation
+​r = cor(price, demand)
 print(r)
-# Regression line of demand on price
-model = lm(demand ~ price)
+​Regression line of demand on price
+​model = lm(demand ~ price)
 print(model)
-# Add regression line to graph
-abline(model, col = "red")
-The correlation is strongly negative (approximately −0.97). This means demand generally decreases as price
-increases. FYBCA – Selected Practical Solutions Page 7
-The regression equation is approximately: Demand = 94.2182 − 1.4909 × Price.
-Assignment 5 – Set B Q5
-The workbook page for Assignment 5 shows Set B questions numbered 3 and 4 only. It does not show a Set B Q5. I have
-therefore included Q4 and have not invented a Q5.
-Quick R command revision
-Command Purpose
-c() Create a vector
-data.frame() Create a data frame
-print() Display output
-hist() Draw histogram
-barplot() Draw bar diagram
-pie() Draw pie chart
-plot() Draw scatter plot
-cor() Calculate correlation
-lm() Fit regression model
-abline() Draw regression line
-mean() Calculate mean
-median() Calculate median
-Before your practical: open R, type one program at a time, and run it. If you get an error, check brackets, commas,
-quotation marks and variable names.
+​Add regression line to graph
+​abline(model, col = "red")
+​Interpretation:
+​Correlation is strongly negative (approx. -0.97). Demand generally decreases
+as price increases.
+​Regression equation: Demand = 94.2182 - 1.4909 * Price.
+​ASSIGNMENT 5 - SET B, Q5
+​Note: The workbook page for Assignment 5 shows Set B questions numbered 3 and
+4 only. It does not show a Set B Q5.
+​================================================================================
+QUICK R COMMAND REVISION
+​Command       | Purpose
+--------------+-----------------------------
+c()           | Create a vector
+data.frame()  | Create a data frame
+print()       | Display output
+hist()        | Draw a histogram
+barplot()     | Draw a bar diagram
+pie()         | Draw a pie chart
+plot()        | Draw a scatter plot
+cor()         | Calculate correlation
+lm()          | Fit a regression model
+abline()      | Draw a regression line
+mean()        | Calculate mean
+median()      | Calculate median
+​Before your practical: Open R, type one program at a time, and run it. If you
+get an error, check brackets, commas, quotation marks, and variable names.
