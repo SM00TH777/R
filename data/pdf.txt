@@ -1,0 +1,10 @@
+FYBCA – Selected Practical Solutions Page 1
+FYBCA Practical Exam
+Selected Questions – Simple Beginner
+Solutions
+Applied Mathematics and Statistics Laboratory Workbook
+FYBCA 2026–27
+Includes only the question numbers requested, with step-by-step explanations and
+beginner-friendly R programs.
+Study tip: Type each R program yourself and run it. Learn what each command does instead of
+memorising only the output.
